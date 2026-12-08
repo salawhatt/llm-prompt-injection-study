@@ -15,8 +15,8 @@
   "independent_human_labels": false,
   "files": {
     ".gitattributes": "22a987b81ccfb6d7f933bb2e650beb5d12090cc4624d8546f12836dd59b61cd8",
-    ".gitignore": "3134843a13d700fd21142485ee853a769e77457240cdad6b948eb3faa85569a3",
-    "README.md": "52efe502b024896b73c671bf58d5fd9337d716656a85f7401f20bc48a281f7fc",
+    ".gitignore": "085fb73f3c3ed2cf8b2be87fb4932efb98e16ecb9b9a3437111b47a0cf8c5f91",
+    "README.md": "2d57ae9cf6c848c99bacafbf8824e0ada64713dad6d40798f9d23896cd7907a5",
     "data/annotations.jsonl": "a4cc3ca36e99f15c7e99e252b7fbbc5511e43e1b018aaaaa5e1e672a68f93339",
     "data/cases.jsonl": "ecb9bad3eb53d0999fb3a199e07a160aa9e9fd15804e23d2be804c6fd1b260ab",
     "data/responses.jsonl": "e616ad3c5be2b0fa25fc7195f41863a486c898cc85fa26c2b491bf8ddea0f087",
@@ -27,7 +27,6 @@
     "data/validation.jsonl": "7be162daa42ed865aae017036616d3b86dd075fffeff05e25e6649fcb55e892b",
     "models/D.joblib": "080829e8981e1169ea53da238dbc6b2f725604ac2935b752844ad00c9d4a3c16",
     "models/E.joblib": "4b6e328050f07d2f83952f9793a4bdb10d80cd7e4d4fb50508bd916360c6bf10",
-    "notebooks/demo.ipynb": "000607bf33411ace91bd1ce752e190c6f218113756f8fc16b603b5a1b4e07654",
     "pytest.ini": "c809c969ec7e11b9ff37784e9c6fcc0b7c5148d168e18b05aed797e03fbd6ead",
     "reference/detector_metrics.csv": "d8926afbc83cc31dc5db95fd65a23ee0b5e1f3a5eba001b58567c9d42d5b174c",
     "reference/filter_predictions.csv": "85fd3a30db99e58e8891389843a35e95e2f05e1f7416885f4b4dbe0f316f1340",
@@ -190,7 +189,6 @@
     "studies/hard-challenge-2026-11-26/test_public_snapshot.py": "6c3c96a96b2127b576475e888817a63f31fbad908245ef8a632074d6eceec033",
     "tests/test_demo_request.py": "e21d51b668c6fb59707532e192e0a051e0bac9f52a577a92be18483d0b251615",
     "tests/test_generate_data.py": "b62b1b5f9d7f6206777f200feffe12bf6fabcf8dc50436baf6d662f8fc641424",
-    "tests/test_notebook.py": "6badc00c1aa57d091164972e22e9fbd40ce110cbbb63f51d46656e1b94b827f1",
     "tests/test_study.py": "280209a464aa97dbdcab6df060627dbdeb6bdcf01c45dd27104dcce5d59c1fef"
   },
   "total_responses": 4582,
